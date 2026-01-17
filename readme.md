@@ -1,4 +1,7 @@
-# TypeScript - Express - MongoDB API Template
+For my MongoDB (Mongoose) template visit [this instead](https://github.com/GonzaAhrexd/express-mongodb-typescript-template)  
+
+# TypeScript - Express - Prisma API Template
+
 
 A minimal TypeScript + Express template for building REST APIs. This repository provides a small starter API (a simple "user" resource) and common configurations for CORS, logging and SQL connection using Prisma.
 
